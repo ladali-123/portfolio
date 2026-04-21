@@ -28,7 +28,7 @@ function Navbar() {
               </div>
               <div>
                 <h1 className="text-xl font-bold text-gray-900">Ladali Kumari</h1>
-                <p className="text-xs text-gray-600 -mt-1">Frontend Developer</p>
+                <p className="text-xs text-gray-600 -mt-1 text-justify">Web Developer</p>
               </div>
             </div>
           </div>

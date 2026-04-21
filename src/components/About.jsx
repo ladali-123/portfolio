@@ -2,8 +2,8 @@ import React from 'react';
 
 function About() {
   const stats = [
-    { number: '3+', label: 'Years Experience', color: 'bg-purple-100 text-purple-600' },
-    { number: '15+', label: 'Projects Completed', color: 'bg-pink-100 text-pink-600' },
+    { number: '1+', label: 'Years Experience', color: 'bg-purple-100 text-purple-600' },
+    { number: '10+', label: 'Projects Completed', color: 'bg-pink-100 text-pink-600' },
     { number: '5+', label: 'Technologies', color: 'bg-purple-100 text-purple-600' }
   ];
 
@@ -32,16 +32,17 @@ function About() {
           {/* Left Content - About Text */}
           <div className="space-y-6">
             <p className="text-lg text-gray-700 leading-relaxed text-justify">
-              I'm a passionate Frontend Developer currently working at <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600 font-semibold">Progressix</span>, 
-              where I contribute to multiple high-impact projects across various 
-              industries. With a strong focus on creating intuitive user experiences 
-              and writing clean, maintainable code.
+             I’m a passionate Web Developer with over one year of hands-on experience in building modern and user-friendly websites. During this journey, 
+             I have worked on multiple real-world projects, many of which are live and actively
+              used by people.
+
+I specialize in creating SEO-friendly websites that not only look good but also perform well on search engines. My focus is always on writing clean, efficient code and delivering websites that provide a smooth user experience
             </p>
             
             <p className="text-lg text-gray-700 leading-relaxed text-justify">
-              My expertise lies in modern JavaScript frameworks, responsive design, 
-              and performance optimization. I enjoy solving complex problems and 
-              turning ideas into functional, beautiful web applications.
+            I'm constantly learning new technologies to improve my skills. Whether it’s developing from scratch or improving an existing website, I always aim to deliver quality work that meets real business needs.
+
+I believe in hard work, consistency, and staying updated with the latest trends in web development.
             </p>
 
             {/* Stats */}

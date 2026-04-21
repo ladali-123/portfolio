@@ -42,7 +42,7 @@ function Footer() {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white">Ladali Kumari</h3>
-                <p className="text-sm text-gray-400">Frontend Developer</p>
+                <p className="text-sm text-gray-400 text-justify">Web Developer</p>
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed text-center md:text-left">

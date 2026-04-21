@@ -7,7 +7,7 @@ function Home() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
   
-  const roles = ['Frontend Developer', 'React Developer', 'JavaScript Expert'];
+  const roles = ['Web Developer', 'React Developer', 'JavaScript Expert'];
   
   useEffect(() => {
     const currentRole = roles[currentIndex];

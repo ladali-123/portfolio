@@ -15,13 +15,13 @@ function Contact() {
   const contactInfo = [
     {
       title: 'Email',
-      value: 'ladali.kumari@example.com',
+      value: 'ladalikumari683@gmail.com',
       link: 'mailto:ladali.kumari@example.com',
       icon: <Mail className="w-5 h-5 text-purple-600" />
     },
     {
       title: 'Phone',
-      value: '+91 98765 43210',
+      value: '+91 8873253050',
       link: 'tel:+919876543210',
       icon: <Phone className="w-5 h-5 text-purple-600" />
     },

@@ -1,48 +1,72 @@
-import React from 'react';
+import React from "react";
 
 function Skills() {
   const skillCategories = [
     {
-      title: "Frontend Technologies",
-      skills: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React.js", "Next.js"]
+      title: "Frontend Development",
+      skills: [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Next.js",
+        "Tailwind CSS",
+        "Framer Motion"
+      ]
     },
     {
-      title: "Styling & Design", 
-      skills: ["Tailwind CSS", "Bootstrap", "SASS/SCSS", "Responsive Design", "CSS Animations", "Material-UI"]
+      title: "Backend Development",
+      skills: [
+        "Node.js",
+        "PHP",
+        "REST APIs",
+        "API Integration",
+        "MySQL"
+      ]
     },
     {
-      title: "Tools & Technologies",
-      skills: ["Git & GitHub", "VS Code", "Figma", "REST APIs", "Webpack", "NPM/Yarn"]
+      title: "Tools & CMS",
+      skills: [
+        "Git & GitHub",
+        "Figma",
+        "WordPress",
+        "VS Code"
+      ]
     }
   ];
 
   return (
-    <section id="skills" className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Section Header */}
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+    <section id="skills" className="py-20 bg-gradient-to-b from-white to-gray-50">
+      <div className="max-w-6xl mx-auto px-4">
+
+        {/* Header */}
+        <div className="text-center mb-14">
+          <div className="text-center ">
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
             My <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Skills</span>
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            A comprehensive overview of my technical expertise and proficiency levels
+        </div>
+          <p className="text-gray-600 mt-3">
+            Technologies I use to build modern and scalable web applications
           </p>
-          <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-pink-600 mx-auto rounded-full mt-6"></div>
         </div>
 
-        {/* Skills Categories */}
-        <div className="grid lg:grid-cols-3 gap-8 mb-16">
-          {skillCategories.map((category, categoryIndex) => (
-            <div key={categoryIndex} className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 border border-purple-100">
-              <h3 className="text-xl font-bold text-gray-900 mb-6 text-center">
+        {/* Skills Grid */}
+        <div className="grid md:grid-cols-3 gap-8">
+          {skillCategories.map((category, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100"
+            >
+              <h3 className="text-xl font-semibold text-gray-900 mb-5 text-center">
                 {category.title}
               </h3>
-              <div className="flex flex-wrap gap-3">
-                {category.skills.map((skill, skillIndex) => (
-                  <span 
-                    key={skillIndex} 
-                    className="px-4 py-2 bg-white text-purple-700 rounded-full font-medium border border-purple-200 shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105"
+
+              <div className="flex flex-wrap gap-3 justify-center">
+                {category.skills.map((skill, i) => (
+                  <span
+                    key={i}
+                    className="px-4 py-2 bg-purple-50 text-purple-700 rounded-full text-sm font-medium border border-purple-100 hover:bg-purple-100 transition"
                   >
                     {skill}
                   </span>
@@ -52,23 +76,13 @@ function Skills() {
           ))}
         </div>
 
-        {/* Skills Summary */}
-        <div className="text-center">
-          <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 border border-purple-100">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">Ready to Build Amazing Projects</h3>
-            <p className="text-lg text-gray-700 mb-6 max-w-3xl mx-auto">
-              With a strong foundation in modern frontend technologies and a passion for creating 
-              exceptional user experiences, I'm ready to bring your ideas to life.
-            </p>
-            <div className="flex flex-wrap justify-center gap-3">
-              {['Problem Solving', 'Team Collaboration', 'Continuous Learning', 'Attention to Detail', 'Code Quality'].map((soft, index) => (
-                <span key={index} className="px-4 py-2 bg-white text-purple-700 rounded-full font-medium border border-purple-200 shadow-sm">
-                  {soft}
-                </span>
-              ))}
-            </div>
-          </div>
+        {/* Footer */}
+        <div className="text-center mt-14">
+          <p className="text-gray-600">
+            Building scalable, fast and user-friendly web applications 🚀
+          </p>
         </div>
+
       </div>
     </section>
   );
